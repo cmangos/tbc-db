@@ -375,6 +375,8 @@ INSERT INTO `spawn_group` (`Id`, `Name`, `Type`, `MaxCount`, `WorldState`, `Flag
 (@SGGUID+10, 'Zangarmarsh - The Lagoon', 1, 3, 0, 0),
 (@SGGUID+11, 'Zangarmarsh - Umbrafen Lake', 1, 3, 0, 0);
 
+DELETE FROM `pool_template` WHERE `entry` = 14160; -- 11 Terokkar Forest (Blackwind Lake /  Lake Ere'Noru / Lake Jorune) - Highland Mixed School (182957)
+
 DELETE FROM spawn_group_entry WHERE Id BETWEEN @SGGUID+0 AND @SGGUID+11;
 INSERT INTO `spawn_group_entry` (Id, Entry, Chance) SELECT @SGGUID+1, entry, 0 FROM gameobject_template WHERE entry IN(182951,182958,182959);
 INSERT INTO `spawn_group_entry` (Id, Entry, Chance) SELECT @SGGUID+2, entry, 0 FROM gameobject_template WHERE entry IN(182951,182958,182959);
@@ -400,3 +402,4 @@ INSERT INTO `spawn_group_spawn` (`Id`, `Guid`, `SlotId`) SELECT @SGGUID+10, guid
 INSERT INTO `spawn_group_spawn` (`Id`, `Guid`, `SlotId`) SELECT @SGGUID+11, guid, -1 FROM gameobject WHERE guid IN(@GGUID+89,@GGUID+351,@GGUID+5,@GGUID+222,@GGUID+194,@GGUID+197,@GGUID+265,@GGUID+420,@GGUID+277,@GGUID+278,@GGUID+290,@GGUID+249,@GGUID+137,@GGUID+297,@GGUID+101,@GGUID+161,@GGUID+220,@GGUID+183,@GGUID+291,@GGUID+335);
 
 UPDATE gameobject SET id=0 WHERE EXISTS(SELECT spawn_group_spawn.guid FROM spawn_group_spawn WHERE gameobject.guid=spawn_group_spawn.guid AND Id IN(@SGGUID+1,@SGGUID+2,@SGGUID+3,@SGGUID+7,@SGGUID+8,@SGGUID+9,@SGGUID+10,@SGGUID+11));
+

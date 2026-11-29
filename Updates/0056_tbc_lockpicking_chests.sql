@@ -72,14 +72,18 @@ SET @SGGUID=10812;
 
 DELETE FROM spawn_group WHERE Id BETWEEN @SGGUID+0 AND @SGGUID+3;
 INSERT INTO `spawn_group` (`Id`, `Name`, `Type`, `MaxCount`, `WorldState`, `Flags`) VALUES
-(@SGGUID+0, 'Zangarmarsh - Wicker Chest', 1, 10, 0, 0),
-(@SGGUID+1, 'Nagrand - Dented Footlocker', 1, 10, 0, 0),
-(@SGGUID+2, 'Ghostlands - Primitive Chest', 1, 15, 0, 0),
-(@SGGUID+3, 'Ghostlands - Burial Chest', 1, 8, 0, 0);
+(@SGGUID+0, 'Zangarmarsh - Wicker Chest (184740)', 1, 10, 0, 0),
+(@SGGUID+1, 'Nagrand - Dented Footlocker (184741)', 1, 10, 0, 0),
+(@SGGUID+2, 'Ghostlands - Primitive Chest (184793)', 1, 15, 0, 0),
+(@SGGUID+3, 'Ghostlands - Burial Chest (181665)', 1, 8, 0, 0);
 
 DELETE FROM spawn_group_spawn WHERE Id BETWEEN @SGGUID+0 AND @SGGUID+3;
 INSERT INTO `spawn_group_spawn` (`Id`, `Guid`, `SlotId`) SELECT @SGGUID+0, guid, -1 FROM gameobject WHERE id IN(184740);
 INSERT INTO `spawn_group_spawn` (`Id`, `Guid`, `SlotId`) SELECT @SGGUID+1, guid, -1 FROM gameobject WHERE id IN(184741);
 INSERT INTO `spawn_group_spawn` (`Id`, `Guid`, `SlotId`) SELECT @SGGUID+2, guid, -1 FROM gameobject WHERE id IN(184793);
 INSERT INTO `spawn_group_spawn` (`Id`, `Guid`, `SlotId`) SELECT @SGGUID+3, guid, -1 FROM gameobject WHERE id IN(181665);
+
+DELETE FROM `pool_template` WHERE `entry` = 13996; -- 20 Ghostlands - Primitive Chest (184793)
+DELETE FROM `pool_template` WHERE `entry` = 13997; -- 9 Zangarmarsh - Wicker Chest (184740)
+DELETE FROM `pool_template` WHERE `entry` = 13999; -- 7 Ghostlands - Burial Chest (181665)
 
