@@ -18,6 +18,7 @@ DELETE FROM pool_creature_template WHERE id = 8298;
 
 -- Spawngroup already exist in Database - Id 261 
 UPDATE spawn_group SET Name = "Blasted Lands - Akubar the Seer (1)" WHERE Id = 261;
+DELETE FROM `spawn_group_spawn` WHERE `Id` = 261;
 INSERT INTO `spawn_group_spawn` (`Id`, `Guid`, `SlotId`, `Chance`) VALUES
 (261, 98534, 0, 0),
 (261, 98535, 0, 0),
@@ -28,7 +29,8 @@ DELETE FROM `creature_template_spells` WHERE `entry` = 8298;
 
 DELETE FROM `creature_spell_list_entry` WHERE `Id` IN (829801);
 INSERT INTO `creature_spell_list_entry` (`Id`, `Name`, `ChanceSupportAction`, `ChanceRangedAttack`) VALUES
-(829801, 'Blasted Lands - Akubar the Seer', 0, 0);
+-- LoadCreatureSpellLists: Invalid creature_spell_list 829801 list, spell 20824 has ranged spell flag but ChanceRangedAttack is 0. Skipping.
+(829801, 'Blasted Lands - Akubar the Seer', 0, 75);
 
 DELETE FROM `creature_spell_list` WHERE `Id` IN (829801);
 INSERT INTO `creature_spell_list` (`Id`, `Position`, `SpellId`, `Flags`, `CombatCondition`, `TargetId`, `ScriptId`, `Availability`, `Probability`, `InitialMin`, `InitialMax`, `RepeatMin`, `RepeatMax`, `Comments`) VALUES
