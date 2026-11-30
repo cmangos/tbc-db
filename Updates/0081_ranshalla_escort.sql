@@ -45,6 +45,10 @@ INSERT INTO `creature_movement` (`id`, `point`, `PositionX`, `PositionY`, `Posit
 
 -- Base Stats
 -- Object Guid: Full: 0x20566000200A0F0000003200003391DA Creature/0 R5528/S50 Map: 1 Entry: 10300 Low: 3379674
+-- WalkSpeed: 2.5
+-- RunSpeed: 8
+-- UnitClass 1
+-- AttackRoundBaseTime: 2000
 -- EntryID: 10300
 -- Health: 3876
 -- MaxHealth: 3876
@@ -53,6 +57,7 @@ INSERT INTO `creature_movement` (`id`, `point`, `PositionX`, `PositionY`, `Posit
 -- MinOffHandDamage: 53.9570159912109375
 -- MaxOffHandDamage: 62.10619354248046875
 -- [0] Resistances: 3435
+UPDATE creature_template SET MinLevel = 58, MaxLevel = 58, UnitClass = 1, SpeedWalk = 1, SpeedRun = 1.14286, MeleeBaseAttackTime = 2000, DamageMultiplier = 1.652, DamageVariance = 0.1853, MinMeleeDmg = 107.914031982421875, MaxMeleeDmg = 124.2123870849609375 WHERE entry = 10300;
 
 DELETE FROM `string_id` WHERE `Id` IN (18016, 18018);
 INSERT INTO `string_id` (`Id`, `Name`) VALUES
