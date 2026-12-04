@@ -24066,7 +24066,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Wastewalker Captive 18206
 ('1820601','18206','1','0','20','1','1000','60000','30000','110000','1','0','54','0','0','5470005','0','0','0','0','0','0','0','0','Wastewalker Captive - Random Say OOC'),
 ('1820602','18206','1','0','100','1','0','60000','40000','80000','0','0','5','16','0','0','0','0','0','0','0','0','0','0','Wastewalker Captive - Emote Kneel OOC'),
--- Mennu Healing Ward - TotemAI
+-- Mennu Healing Ward
 -- Coilfang Scale-Healer 21126 - spell_list
 ('2112601','21126','4','0','15','0','0','0','0','0','0','0','54','0','0','12000','0','0','0','0','0','0','0','0','Coilfang Scale-Healer - Text on Aggro'),
 ('2112602','-5470089','1','0','100','1','1000','10000','50000','600000','0','0','53','5470005','0','0','0','0','0','0','0','0','0','0','Coilfang Scale-Healer - Start RelayScript OOC'),
@@ -26756,7 +26756,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('844305','8443','0','0','100','1025','5000','10000','10000','15000','0','0','11','12888','5','512','0','0','0','0','0','0','0','0','Avatar of Hakkar - Cast Cause Insanity'),
 -- Nightmare Suppressor 8497
 ('849701','8497','11','0','100','0','0','0','0','0','0','0','11','7741','0','0','54','0','0','26','0','0','0','0','Nightmare Suppressor - Cast Summoned Demon, Yell on Spawn'),
--- Atal'ai Totem 8510 - TotemAI
+-- Atal'ai Totem 8510
 -- Atal'alarion 8580 (3.3.0 Official Data)
 ('858001','8580','11','0','100','0','0','0','0','0','0','0','1','4485','0','0','0','0','0','0','0','0','0','0','Atal''alarion - Yell on Spawn'),
 ('858002','8580','4','0','100','0','0','0','0','0','0','0','1','6216','0','0','0','0','0','0','0','0','0','0','Atal''alarion - Yell on Aggro'),
@@ -30209,7 +30209,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('2421703','24217','0','0','100','1025','3000','9000','10000','15000','0','0','11','42747','1','0','0','0','0','0','0','0','0','0','Amani Bear Mount - Cast Crunch Armor'),
 ('2421704','24217','1','0','100','0','1000','1000','0','0','0','0','41','0','0','0','0','0','0','0','0','0','0','0','Amani Bear Mount - Forced Despawn OOC'),
 -- Eagle Trash Aggro Trigger 24223 - npc_eagle_trash_aggro_trigger
--- Corrupted Lightning Totem 24224 - npc_corrupted_lightning_totem & TotemAI
+-- Corrupted Lightning Totem 24224 - npc_corrupted_lightning_totem
 -- Amani'shi Warrior 24225
 ('2422501','24225','9','0','100','1024','8','25','0','0','0','0','11','43519','1','0','0','0','0','0','0','0','0','0','Amani''shi Warrior - Cast Charge'),
 ('2422502','24225','13','0','100','1025','10000','15000','0','0','0','0','11','43518','1','0','0','0','0','0','0','0','0','0','Amani''shi Warrior - Cast Kick on Target Casting'),
@@ -31672,7 +31672,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Windwall Totem III 9689 - TotemAI
 -- Moonflare Totem 10183 - TotemAI
 -- Flame Buffet Totem 10217 - TotemAI
--- Superior Healing Ward 10218 - TotemAI
+-- Superior Healing Ward 10218
 -- Mana Tide Totem 10467 - TotemAI
 -- Flametongue Totem IV 10557 - TotemAI
 -- Shahram 10718
@@ -31750,7 +31750,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Eye of the Storm Envoy 22015
 ('2201501','22015','1','0','100','1','10000','90000','20000','70000','0','0','10','11','18','0','0','0','0','0','0','0','0','0','Eye of the Storm Envoy - Random Laugh or Cry Emote'),
 ('2201502','22015','1','0','100','1','5000','25000','5000','15000','0','0','5','1','0','0','0','0','0','0','0','0','0','0','Eye of the Storm Envoy - Talk Emote OOC'),
--- Brain Wash Totem 15112 - TotemAI
+-- Brain Wash Totem 15112
 -- Ancient Mana Spring Totem 15304 - TotemAI
 -- Darkmoon Steam Tonk 15328
 ('1532801','15328','11','0','100','0','0','0','0','0','0','0','11','27749','0','2','11','24937','11','130','54','11929','11','0','Darkmoon Steam Tonk - Cast Initialize Tank and Cast Using Control Console and Whisper Player on Spawn'),
@@ -31891,8 +31891,8 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('1964406','19644','22','0','100','1','130','0','0','0','0','0','5','274','0','0','0','0','0','0','0','0','0','0','Image of Archmage Vargoth - No on Receive Emote Slap'),
 -- Venomous Snake 19833 - npc_snakes
 -- Viper 19921 - npc_snakes
--- Mennu's Healing Ward 20208 - TotemAI
--- Charming Totem 20343 - TotemAI doesnt work but EAI is prevented by "class TotemAI"
+-- Mennu's Healing Ward 20208
+-- Charming Totem 20343
 ('2034301','20343','11','0','100','0','0','0','0','0','0','0','38','0','0','0','21','0','0','0','20','0','0','0','Charming Totem - Zone Combat Pulse and Stop Movement and Stop Melee on Spawn'),
 ('2034302','20343','0','0','100','1024','1000','1000','0','0','0','0','11','35120','4','544','0','0','0','0','0','0','0','0','Charming Totem - Cast Charm'),
 -- Strength of Earth Totem 21992 - TotemAI
@@ -31910,7 +31910,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('2222809','22228','29','0','100','0','4000','4000','0','0','0','0','11','38610','0','0','0','0','0','0','0','0','0','0','Flame Wave II - Cast Flame Wave on Generic Timer'),
 ('2222810','22228','29','0','100','0','4500','4500','0','0','0','0','11','38610','0','0','0','0','0','0','0','0','0','0','Flame Wave II - Cast Flame Wave on Generic Timer'),
 ('2222811','22228','29','0','100','0','5000','5000','0','0','0','0','11','38610','0','0','0','0','0','0','0','0','0','0','Flame Wave II - Cast Flame Wave on Generic Timer'),
--- Spirit Calling Totem 22318 - TotemAI
+-- Spirit Calling Totem 22318
 -- Legion Fel Cannon MKII 22451
 ('2245101','22451','11','0','100','0','0','0','0','0','0','0','57','3','50','0','0','0','0','0','0','0','0','0','Legion Fel Cannon MKII - Enable TYPE_NO_MELEE_MODE on Spawn'),
 ('2245102','22451','0','0','100','1025','0','1000','2500','2500','0','0','11','36238','1','0','0','0','0','0','0','0','0','0','Legion Fel Cannon MKII - Cast Fel Cannon Blast'),
