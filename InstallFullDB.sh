@@ -2332,6 +2332,7 @@ function backup_restore_all_last()
   local lastCharFile=""
   local lastRealmFile=""
   local lastLogsFile=""
+  local allGood=true
   IFS=$'\n'
   while read -r currFile; do
     if [ ! -f "${currFile}" ]; then
@@ -2386,8 +2387,16 @@ function backup_restore_all_last()
   IFS="$OLDIFS"
 
   for filename in "${filenames[@]}"; do
-    backup_restore_file "$filename" $1
+    if ! backup_restore_file "$filename" $1; then
+      allGood=false
+    fi
   done
+
+  if [ "$allGood" = false ]; then
+    false
+    return
+  fi
+  true
 }
 
 function backup_restore()
@@ -2913,15 +2922,30 @@ function auto_script_apply_core_update()
 # do a backup
 function auto_script_backup()
 {
+  local allGood=true
   show_mysql_settings
   echo
   echo "Starting to backup your database ..."
-  backup_create "WORLD"
-  if [[ "$1" = "full" ]];then
-    backup_create "CHAR"
-    backup_create "REALM"
-    backup_create "LOGS"
+  if ! backup_create "WORLD"; then
+    allGood=false
   fi
+  if [[ "$1" = "full" ]];then
+    if ! backup_create "CHAR"; then
+      allGood=false
+    fi
+    if ! backup_create "REALM"; then
+      allGood=false
+    fi
+    if ! backup_create "LOGS"; then
+      allGood=false
+    fi
+  fi
+
+  if [ "$allGood" = false ]; then
+    false
+    return
+  fi
+  true
 }
 
 # restore previous backup
@@ -2952,7 +2976,10 @@ function auto_script_restore()
     return
   fi
 
-  backup_restore_file $1 $2
+  if ! backup_restore_file $1 $2; then
+    false
+    return
+  fi
 
   true
 }
@@ -3057,7 +3084,9 @@ if [[ "$1" = "-Config" ]]; then
 fi
 
 if [[ "$1" = "-Backup" ]]; then
-  auto_script_backup $2
+  if ! auto_script_backup $2; then
+    exit 1
+  fi
   exit 0
 fi
 
