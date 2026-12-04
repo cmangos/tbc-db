@@ -17115,7 +17115,6 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('2306110','23061','6','5','100','0','0','0','0','0','0','0','53','10127','0','0','0','0','0','0','0','0','0','0','Rivendark - Start Relay Script on Death (Phase 1)'),
 ('2306111','23061','21','5','100','0','0','0','0','0','0','0','41','8000','0','0','53','10128','0','0','0','0','0','0','Rivendark - Delayed Despawn and Start Relay Script on Reached Home (Phase 1)'),
 -- Legion Flak Cannon 23076
-('2307601','23076','10','0','100','1','0','60','7000','10000','0','0','11','41598','6','2','0','0','0','0','0','0','0','0','Fel Flak Cannon - Cast Knockdown Felcannon: The Bolt Pair on Player Proximity'),
 -- [PH]Knockdown Fel Cannon Dummy 23077
 -- Fel Imp Defender 23078
 ('2307801','23078','11','0','100','0','0','0','0','0','0','0','57','2','35','0','0','0','0','0','0','0','0','0','Fel Imp Defender - Enable Range Mode on Spawn'),
