@@ -2,7 +2,7 @@
 -- Three aggro bunnies 23077 at the same spot above each cannon: cannon + (17.3, -10, 75.0833), cannon orientation.
 -- 22 of the 24 spots are retail positions, the 2 others (above the cannons at 2938.88 6815.03 and 2996.21 7039.09) follow the same offset.
 -- Two more cannons 23076 at retail positions.
-SET @CGUID := 30180;
+SET @CGUID := 5304131;
 
 DELETE FROM `creature` WHERE `guid` BETWEEN @CGUID+0 AND @CGUID+73;
 INSERT INTO `creature` (`guid`, `id`, `map`, `spawnMask`, `position_x`, `position_y`, `position_z`, `orientation`, `spawntimesecsmin`, `spawntimesecsmax`, `spawndist`, `MovementType`) VALUES
