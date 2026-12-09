@@ -4532,6 +4532,7 @@ INSERT INTO `dbscripts_on_creature_movement` (`id`, `delay`, `priority`, `comman
 -- Player started end event 
 (1787621,0,0,58,@SGGUID+60,0,0,0,0,0,0,0,0,0,0,0,0,0,'Thrall Escort - Thrall - Spawn Epoch Hunter'),
 -- RP with Taretha before leavling inn
+(1787622,0,0,25,1,0,0,0,0,0,0,0,0,0,0,0,0,0,'Thrall Escort - Thrall - Run Mode'),
 (1787622,0,1,0,0,0,0,0,0,0,16017,0,0,0,0,0,0,0,'Thrall Escort - Thrall - Say Text'),
 (1787622,4000,0,15,33125,0,0,18887,10,4,0,0,0,0,0,0,0,0,'Thrall Escort - Taretha - Cast Shadow Spike'),
 (1787622,4000,1,1,34,0,0,18887,10,0,0,0,0,0,0,0,0,0,'Thrall Escort - Taretha - Emote OneShotWoundCritical'),
@@ -4539,6 +4540,7 @@ INSERT INTO `dbscripts_on_creature_movement` (`id`, `delay`, `priority`, `comman
 (1787622,8000,0,36,0,0,0,18887,10,1,0,0,0,0,0,0,0,0,'Thrall Escort - Thrall - Face Taretha'),
 (1787622,8000,1,0,0,0,0,0,0,0,16020,0,0,0,0,0,0,0,'Thrall Escort - Thrall - Say Text'),
 -- spawn Epoch wave 1
+(1787623,0,0,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,'Thrall Escort - Thrall - Walk Mode'),
 (1787623,0,0,32,1,0,0,0,0,0,0,0,0,0,0,0,0,0,'Thrall Escort - Thrall - Pause Waypoints'),
 (1787623,0,1,0,0,0,0,18096,30,0,16021,0,0,0,0,0,0,0,'Thrall Escort - Epoch - Yell Text'),
 -- Epoch Hunter
