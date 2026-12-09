@@ -19327,8 +19327,9 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Ambassador Solannas 20163
 ('2016301','20163','11','0','100','0','0','0','0','0','0','0','57','2','35','0','11','34427','0','0','0','0','0','0','Ambassador Solannas - Enable Range Mode on Spawn and Cast Ethereal Teleport'),
 -- Dealer Dunar (20194) - NSR
--- Ambassador's Honor Guard
+-- Ambassador's Honor Guard 20199
 ('2019901','20199','11','0','100','0','0','0','0','0','0','0','11','34427','0','0','0','0','0','0','0','0','0','0','Ambassador''s Honor Guard - Cast Ethereal Teleport on Spawn'),
+('2019902','20199','0','0','100','1025','3000','12000','10000','20000','0','0','11','15284','1','0','0','0','0','0','0','0','0','0','Ambassador''s Honor Guard - Cast Cleave'),
 -- Cragskaar 20202
 ('2020201','20202','9','0','100','1025','0','10','12000','16000','0','0','11','32959','4','0','0','0','0','0','0','0','0','0','Cragskaar - Cast Knock Away'),
 ('2020202','20202','2','0','100','1024','90','0','0','0','0','0','11','36048','0','0','0','0','0','0','0','0','0','0','Cragskaar - Cast Summon Motherlode Shardling at 90% HP'),
