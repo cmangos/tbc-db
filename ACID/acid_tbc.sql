@@ -21147,8 +21147,9 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('1941638','-5306045','1','0','75','1','1000','6000','9000','14000','0','0','5','1','0','0','0','0','0','0','0','0','0','0','Ancient Draenei Spirit - EmoteTalk  OOC'),
 -- Ramdor the Mad 19417
 ('1941701','19417','1','0','100','1','20000','70000','20000','70000','0','0','53','1941701','0','0','0','0','0','0','0','0','0','0','Ramdor the Mad - Start RelayScript OOC'),
--- Lower City Operative
+-- Lower City Operative 19501
 ('1950101','19501','2','0','100','1','50','0','10000','13000','0','0','45','5','50','0','1','16879','16878','16877','0','0','0','0','Lower City Operative - Send AI Event and Say Random Text at 50% HP'),
+('1950102','19501','0','0','100','1025','5000','10000','13000','26000','0','0','11','15284','1','0','0','0','0','0','0','0','0','0','Lower City Operative - Cast Cleave'),
 -- Lower City Healer 19502
 ('1950201','19502','30','0','100','1','5','19501','0','0','0','0','11','34119','15','0','1','16893','16885','0','0','0','0','0','Lower City Healer - Cast Greater Heal (Rank 7) and Say Random Text on Receive AI Event'),
 -- Grek
