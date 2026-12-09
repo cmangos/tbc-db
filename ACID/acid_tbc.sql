@@ -18670,7 +18670,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('2234204','22342','0','0','100','1025','9000','14000','14000','20000','0','0','11','22744','4','1024','0','0','0','0','0','0','0','0','Deathshadow Spellbinder - Cast Chains of Ice'),
 ('2234205','22342','9','0','100','1025','0','40','5800','6600','0','0','11','34446','1','256','0','0','0','0','0','0','0','0','Deathshadow Spellbinder - Cast Arcane Missiles'),
 ('2234206','22342','30','2','100','1','5','22400','0','0','0','0','11','39123','10','0','22','1','0','0','50','1','0','0','Deathshadow Spellbinder - Cast Purple Beam and Set Phase 1 and Set React State on Receive AI Event A (Phase 0)'),
-('2234207','22342','1','1','100','1','7000','9000','0','0','0','0','52','3','0','0','22','0','0','0','50','2','0','0','Deathshadow Spellbinder - Interrupt Channeling and Set Phase 0 and Set React State on Timer OOC (Phase 1)'),
+('2234207','22342','1','1','100','1','10000','16000','10000','16000','0','0','52','3','0','0','22','0','0','0','50','2','0','0','Deathshadow Spellbinder - Interrupt Channeling and Set Phase 0 and Set React State on Timer OOC (Phase 1)'),
 ('2234208','22342','4','0','100','0','0','0','0','0','0','0','50','2','0','0','0','0','0','0','0','0','0','0','Deathshadow Spellbinder - Set React State on Aggro'),
 -- Deathshadow Archon 22343
 ('2234301','22343','0','0','100','1025','6000','12000','20000','26000','0','0','11','31996','1','0','0','0','0','0','0','0','0','0','Deathshadow Archon - Cast Bloodthirst'),
