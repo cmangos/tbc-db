@@ -2377,8 +2377,10 @@ INSERT INTO `creature_spawn_entry` (`guid`, `entry`) VALUES
 (@CGUID+580, 20426), (@CGUID+580, 20428), (@CGUID+580, 20429), (@CGUID+580, 20430),
 (@CGUID+581, 20426), (@CGUID+581, 20428), (@CGUID+581, 20429), (@CGUID+581, 20430);
 
-DELETE FROM creature_spawn_data WHERE Guid IN (@CGUID+684, @CGUID+685, @CGUID+686, @CGUID+665, @CGUID+666, @CGUID+667, @CGUID+693, @CGUID+694, @CGUID+695, @CGUID+696, @CGUID+697, @CGUID+698, @CGUID+699, @CGUID+700, @CGUID+701, @CGUID+702, @CGUID+703, @CGUID+704);
+DELETE FROM creature_spawn_data WHERE Guid IN (@CGUID+478, @CGUID+684, @CGUID+685, @CGUID+686, @CGUID+665, @CGUID+666, @CGUID+667, @CGUID+693, @CGUID+694, @CGUID+695, @CGUID+696, @CGUID+697, @CGUID+698, @CGUID+699, @CGUID+700, @CGUID+701, @CGUID+702, @CGUID+703, @CGUID+704);
 INSERT INTO `creature_spawn_data` (`Guid`, `Id`) VALUES 
+-- Taretha
+(@CGUID+478, 1888701),
 -- Captain Skarloc group
 (@CGUID+684, 1786201),
 (@CGUID+685, 1786001),
@@ -2410,7 +2412,7 @@ INSERT INTO `creature_spawn_data` (`Guid`, `Id`) VALUES
 (@CGUID+704, 1809401);
 
 
-DELETE FROM creature_spawn_data_template WHERE Entry IN (1783301, 1786001, 1786201, 1787601, 1809601, 2317701, 2317702, 2317703, 2317704);
+DELETE FROM creature_spawn_data_template WHERE Entry IN (1783301, 1786001, 1786201, 1787601, 1809201, 1809301, 1809401, 1809601, 1888701, 2317701, 2317702, 2317703, 2317704);
 INSERT INTO `creature_spawn_data_template` (`Entry`, `NpcFlags`, `UnitFlags`, `ModelId`, `EquipmentId`, `SpawnFlags`, `RelayId`, `Name`) VALUES 
 ('1783301', 0, 33600, 0, -1, 0, 0, 'OHF - Durnholde Warden - UnitFlags and RunMode'), 
 ('1786001', 0, 33600, 0, -1, 0, 0, 'OHF - Durnholde Veteran - UnitFlags and RunMode'), 
@@ -2420,6 +2422,7 @@ INSERT INTO `creature_spawn_data_template` (`Entry`, `NpcFlags`, `UnitFlags`, `M
 ('1809201', 0, 33600, 18247, 0, 0, 0, 'OHF - Tarren Mill Guardsman - UnitFlags and Display'),
 ('1809301', 0, 33600, 18267, 0, 0, 0, 'OHF - Tarren Mill Protector - UnitFlags and Display'),
 ('1809401', 0, 33600, 18262, 0, 0, 0, 'OHF - Tarren Mill Lookout - UnitFlags and Display'),
+('1888701', 0, -1, 0, -1, 0, 0, 'OHF - Taretha - NpcFlags'),
 ('2317701', 0, -1, 0, -1, 0, @RELAYID+13, 'OHF - Tarren Mill Lookout - RelayScript'),
 ('2317702', 0, -1, 0, -1, 0, @RELAYID+14, 'OHF - Tarren Mill Lookout - RelayScript'),
 ('2317703', 0, -1, 0, -1, 0, @RELAYID+15, 'OHF - Generic - RelayScript'),

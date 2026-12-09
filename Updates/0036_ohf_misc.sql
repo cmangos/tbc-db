@@ -238,7 +238,8 @@ UPDATE creature_template SET ExtraFlags = 4096 WHERE entry IN (17876,18887);
 UPDATE `broadcast_text` SET `EmoteID1`='0' WHERE (`Id`='16499');
 
 -- Taretha doesnt have NpcFlags on spawn, she gets it during Thrall Escort
-UPDATE creature_template SET NpcFlags = 0 WHERE entry = 18887;
+-- Set NPCFlags in creature_template to 1 to silence core error
+UPDATE creature_template SET NpcFlags = 1 WHERE entry = 18887;
 
 -- UnitFlags for Tarren Mill NPCs spawned during Escort
 -- Tarren Mill Lookout 18094 - 20546 - spawned in INN
