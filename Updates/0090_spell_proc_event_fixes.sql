@@ -4,4 +4,5 @@ UPDATE spell_proc_event SET SpellFamilyName=0 WHERE entry IN(26119); -- has pala
 
 -- now merged into the core
 UPDATE spell_proc_event SET SpellFamilyMask0=0,SpellFamilyMask1=0,SpellFamilyMask2=0,procFlags=0 WHERE procFlags > 0 OR SpellFamilyMask0 > 0 OR SpellFamilyMask1 > 0 OR SpellFamilyMask2 > 0;
+DELETE FROM spell_proc_event WHERE entry IN(19228); -- Improved Wing Clip: a SchoolMask in the row makes the core skip the class mask of its spell data (Wing Clip)
 
