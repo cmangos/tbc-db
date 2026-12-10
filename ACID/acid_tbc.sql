@@ -31880,8 +31880,8 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Orgrimmar Reveler 15908
 ('1590801','15908','11','0','100','0','2','493','0','0','0','0','2','35','0','0','0','0','0','0','0','0','0','0','Orgrimmar Reveler - Set faction to 35 if spawned in Moonglade'),
 -- Blood Elf Reveler (23045) - HOLIDAY SPECIFIC BUFFS FROM DOING EMOTES (NEED MORE INFORMATION) - New Year's Eve?
--- Spectral Stalker 16093
-('1609301','16093','29','0','100','0','5000','5000','0','0','0','0','19','768','0','0','0','0','0','0','0','0','0','0','Spectral Stalker - Remove UnitFlags on Generic Timer'),
+-- Spectral Stalker 16093: immune to players until the script that spawns it makes it attack
+('1609301','16093','29','0','100','0','5000','5000','0','0','0','0','19','512','0','0','0','0','0','0','0','0','0','0','Spectral Stalker - Remove UNIT_FLAG_IMMUNE_TO_NPC on Generic Timer'),
 -- Sandworm 17075 - npc_burster_worm
 -- Invisible Man 17286 - npc_invible_man
 -- Crashin' Thrashin' Robot 17299
