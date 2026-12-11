@@ -27116,11 +27116,8 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Tempest Keep: The Mechanar - (4.3.4 Official Data - Normal/Heroic)
 -- ==================================================================
 -- Mercutio (12581) - NSR
--- Tempest-Forge Patroller 19166 (4.3.4 Official Data - Normal/Heroic)
+-- Tempest-Forge Patroller 19166 - creature_spell_list
 ('1916601','19166','1','0','75','1','30000','120000','120000','240000','0','0','1','16785','17913','0','0','0','0','0','0','0','0','0','Tempest-Forge Patroller - Random Say OOC'),
-('1916602','19166','0','0','100','1027','6100','10400','6800','16900','0','0','11','35012','1','0','0','0','0','0','0','0','0','0','Tempest-Forge Patroller (Normal) - Cast Charged Arcane Missle'),
-('1916603','19166','0','0','100','1029','6100','10400','6800','16900','0','0','11','38941','1','0','0','0','0','0','0','0','0','0','Tempest-Forge Patroller (Heroic) - Cast Charged Arcane Missle'),
-('1916604','19166','0','0','100','1025','9700','16400','12500','20500','0','0','11','35011','1','0','0','0','0','0','0','0','0','0','Tempest-Forge Patroller - Cast Knockdown'),
 ('1916605','19166','2','0','100','0','50','0','0','0','0','0','39','30','0','0','1','1064','0','0','0','0','0','0','Tempest-Forge Patroller - Call For Help, Emote at 50% HP'),
 -- Bloodwarder Slayer (4.3.4 Official Data - Normal/Heroic)
 ('1916701','19167','11','0','100','0','0','0','0','0','0','0','30','1','2','3','0','0','0','0','0','0','0','0','Bloodwarder Slayer - Random Phase on Spawn'),
