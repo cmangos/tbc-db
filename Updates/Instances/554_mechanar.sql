@@ -11,6 +11,9 @@ EndDBScriptData */
 SET @CGUID := 5540000; -- creatures
 SET @OGUID := 5540000; -- gameobjects
 SET @SGGUID := 5540000; -- spawn_groups
+SET @STRINGID := 5540000; -- stringids
+SET @RELAYID := 5540000; -- used for dbscripts
+
 
 -- =========
 -- CREATURES
@@ -111,6 +114,36 @@ INSERT INTO `creature_addon` (`guid`, `mount`, `stand_state`, `sheath_state`, `e
 (@CGUID+56, 0, 0, 1, 28, 0, NULL), -- Mechanar Tinkerer
 (@CGUID+57, 0, 0, 1, 28, 0, NULL); -- Mechanar Tinkerer
 
+
+DELETE FROM creature_spawn_data WHERE Guid BETWEEN @CGUID+82 AND @CGUID+98;
+INSERT INTO `creature_spawn_data` (`Guid`, `Id`) VALUES 
+-- Bridge Waves
+(@CGUID+82, 2099001),
+(@CGUID+83, 2099001),
+(@CGUID+84, 2099001),
+(@CGUID+85, 2099001),
+
+(@CGUID+86, 2099001),
+(@CGUID+87, 2099001),
+(@CGUID+88, 2099001),
+
+(@CGUID+89, 2099001),
+(@CGUID+90, 2099001),
+(@CGUID+91, 2099001),
+(@CGUID+92, 2099001),
+(@CGUID+93, 2099001),
+(@CGUID+94, 2099001),
+(@CGUID+95, 2099001),
+(@CGUID+96, 2099001),
+(@CGUID+97, 2099001),
+-- Pathaleon
+(@CGUID+98, 1922001);
+
+DELETE FROM creature_spawn_data_template WHERE Entry IN (1922001, 2099001);
+INSERT INTO `creature_spawn_data_template` (`Entry`, `RelayId`, `Name`) VALUES 
+(1922001, @RELAYID+1, 'Mechanar - Pathaleon - SpawnScript Relay'),
+(2099001, @RELAYID+0, 'Mechanar - BridgeWaves - SpawnScript Relay');
+
 -- REPLACE INTO `creature_template_addon` (`entry`, `mount`, `stand_state`, `sheath_state`, `emote`, `moveflags`, `auras`) VALUES
 
 -- INSERT INTO `creature_linking` (`guid`, `master_guid`, `flag`) VALUES
@@ -199,7 +232,31 @@ INSERT INTO `creature` (`guid`, `id`, `map`, `spawnMask`, `position_x`, `positio
 (@CGUID+78, 20990, 554, 3, 168.9602, -87.276745, 0.789825, 3.19395, 7200, 7200, 0, 0), -- Bloodwarder Physician
 (@CGUID+79, 20990, 554, 3, 120.378166, -82.303398, 15.0098361, 3.21140, 7200, 7200, 0, 0), -- Bloodwarder Physician
 (@CGUID+80, 20990, 554, 3, 77.9449768, -60.83882, 15.007998, 3.4732, 7200, 7200, 0, 0), -- Bloodwarder Physician
-(@CGUID+81, 20990, 554, 3, 37.46082, -60.79094, 0.246396, 2.6529, 7200, 7200, 0, 0); -- Bloodwarder Physician
+(@CGUID+81, 20990, 554, 3, 37.46082, -60.79094, 0.246396, 2.6529, 7200, 7200, 0, 0), -- Bloodwarder Physician
+-- bridge wave 01
+(@CGUID+82, 19510, 554, 0, 233.93935, -18.674612, 26.411728, 6.0995283, 7200, 7200, 0, 0), -- Bloodwarder Centurion
+(@CGUID+83, 19168, 554, 0, 237.38016, -21.114864, 26.41173, 6.1910763, 7200, 7200, 0, 0), -- Sunseeker Astromage
+(@CGUID+84, 20990, 554, 0, 235.29147, -26.643213, 26.411734, 0.1735057, 7200, 7200, 0, 0), -- Bloodwarder Physician
+(@CGUID+85, 19168, 554, 0, 240.79858, -25.21609, 26.411732, 0.1451344, 7200, 7200, 0, 0), -- Sunseeker Astromage
+-- bridge wave 02
+(@CGUID+86, 19735, 554, 0, 199.94504, -22.85885, 24.95783, 6.2825365, 7200, 7200, 0, 0), -- Tempest-Forge Destroyer
+-- bridge wave 03
+(@CGUID+87, 20988, 554, 0, 176.68483, -26.01021, 24.95783, 0.0462318, 7200, 7200, 0, 0), -- Sunseeker Engineer
+(@CGUID+88, 20988, 554, 0, 178.82074, -17.369684, 24.957834, 6.1837611, 7200, 7200, 0, 0), -- Sunseeker Engineer
+(@CGUID+89, 20990, 554, 0, 180.22464, -22.488562, 24.95783, 6.2706370, 7200, 7200, 0, 0), -- Bloodwarder Physician
+-- bridge wave 04
+(@CGUID+90, 20988, 554, 0, 142.5328, 40.693256, 24.957832, 4.6276121, 7200, 7200, 0, 0), -- Sunseeker Engineer
+(@CGUID+91, 19168, 554, 0, 137.9904, 37.270515, 24.957834, 4.8359690, 7200, 7200, 0, 0), -- Sunseeker Astromage
+(@CGUID+92, 20990, 554, 0, 134.7064, 41.16865, 24.957832, 4.9477501, 7200, 7200, 0, 0), -- Bloodwarder Physician
+-- bridge wave 05
+(@CGUID+93, 19735, 554, 0, 137.8275, 53.181282, 24.957834, 4.7533731, 7200, 7200, 0, 0), -- Tempest-Forge Destroyer
+-- bridge wave 06
+(@CGUID+94, 20059, 554, 0, 141.39761, 102.78626, 26.456629, 4.6428018, 7200, 7200, 0, 0), -- Sunseeker Netherbinder
+(@CGUID+95, 20988, 554, 0, 140.82808, 112.03631, 26.456629, 4.6590815, 7200, 7200, 0, 0), -- Sunseeker Engineer
+(@CGUID+96, 19168, 554, 0, 135.33069, 99.96439, 26.456627, 4.7370057, 7200, 7200, 0, 0), -- Sunseeker Astromage
+(@CGUID+97, 20990, 554, 0, 134.30623, 109.1506, 26.456629, 4.7481713, 7200, 7200, 0, 0), -- Bloodwarder Physician
+-- Pathaleon the Calculator
+(@CGUID+98, 19220, 554, 0, 139.5425, 149.31921, 25.659037, 4.5902157, 86400, 86400, 0, 0); -- Pathaleon the Calculator
 
 -- ===========
 -- GAMEOBJECTS
@@ -288,7 +345,15 @@ INSERT INTO `spawn_group` (`Id`, `Name`, `Type`, `MaxCount`, `WorldState`, `Flag
 (@SGGUID+21, 'The Mechanar - Group 020 | Mechanar Tinkerer (2) - Sunseeker Engineer (2)', 0, 4, 0, 1, 0),
 -- Groups on 2nd floor at 2nd boss
 (@SGGUID+22, 'The Mechanar - Group 021 | Bloodwarder Centurion (2) - Sunseeker Astromage (2)', 0, 4, 0, 1, 0),
-(@SGGUID+23, 'The Mechanar - Group 022 | Bloodwarder Centurion (2) - Sunseeker Astromage (2)', 0, 4, 0, 1, 0);
+(@SGGUID+23, 'The Mechanar - Group 022 | Bloodwarder Centurion (2) - Sunseeker Astromage (2)', 0, 4, 0, 1, 0),
+-- Bridge Event
+(@SGGUID+24, 'The Mechanar - Group 023 | Bridge Wave 01 | Bloodwarder Centurion - Bloodwarder Physician - Sunseeker Astromage (2)', 0, 0, 0, 1, @STRINGID+1),
+(@SGGUID+25, 'The Mechanar - Group 024 | Bridge Wave 02 | Tempest-Forge Destroyer', 0, 0, 0, 1, @STRINGID+2),
+(@SGGUID+26, 'The Mechanar - Group 025 | Bridge Wave 03 | Bloodwarder Physician - Sunseeker Engineer (2)', 0, 0, 0, 1, @STRINGID+3),
+(@SGGUID+27, 'The Mechanar - Group 026 | Bridge Wave 04 | Bloodwarder Physician - Sunseeker Astromage - Sunseeker Engineer', 0, 0, 0, 1, @STRINGID+4),
+(@SGGUID+28, 'The Mechanar - Group 027 | Bridge Wave 05 | Tempest-Forge Destroyer', 0, 0, 0, 1, @STRINGID+5),
+(@SGGUID+29, 'The Mechanar - Group 028 | Bridge Wave 06 | Bloodwarder Physician - Sunseeker Astromage - Sunseeker Engineer - Sunseeker Netherbinder', 0, 0, 0, 1, @STRINGID+6),
+(@SGGUID+30, 'The Mechanar - Group 029 | Bridge Wave 07 | Pathaleon the Calculator', 0, 0, 0, 1, @STRINGID+7);
 
 INSERT INTO `spawn_group_entry` (`Id`, `Entry`, `MinCount`, `MaxCount`, `Chance`) VALUES
 (@SGGUID+1, 184940, 0, 0, 0), -- Bound Adamantite Chest 
@@ -370,7 +435,31 @@ INSERT INTO `spawn_group_spawn` (`Id`, `Guid`, `SlotId`, `Chance`) VALUES
 (@SGGUID+23, @CGUID+27, 0, 0),
 (@SGGUID+23, @CGUID+28, 1, 0),
 (@SGGUID+23, @CGUID+16, 2, 0),
-(@SGGUID+23, @CGUID+17, 3, 0);
+(@SGGUID+23, @CGUID+17, 3, 0),
+-- bridge wave 01
+(@SGGUID+24, @CGUID+82, 0, 0),
+(@SGGUID+24, @CGUID+83, 1, 0),
+(@SGGUID+24, @CGUID+84, 2, 0),
+(@SGGUID+24, @CGUID+85, 3, 0),
+-- bridge wave 02
+(@SGGUID+25, @CGUID+86, 0, 0),
+-- bridge wave 03
+(@SGGUID+26, @CGUID+87, 0, 0),
+(@SGGUID+26, @CGUID+88, 1, 0),
+(@SGGUID+26, @CGUID+89, 2, 0),
+-- bridge wave 04
+(@SGGUID+27, @CGUID+90, 0, 0),
+(@SGGUID+27, @CGUID+91, 1, 0),
+(@SGGUID+27, @CGUID+92, 2, 0),
+-- bridge wave 05
+(@SGGUID+28, @CGUID+93, 0, 0),
+-- bridge wave 06
+(@SGGUID+29, @CGUID+94, 0, 0),
+(@SGGUID+29, @CGUID+95, 1, 0),
+(@SGGUID+29, @CGUID+96, 2, 0),
+(@SGGUID+29, @CGUID+97, 3, 0),
+-- Pathaleon the Calculator
+(@SGGUID+30, @CGUID+98, 0, 0);
 
 INSERT INTO `spawn_group_formation` (`Id`, `FormationType`, `FormationSpread`, `FormationOptions`, `PathId`, `MovementType`, `Comment`) VALUES
 (@SGGUID+2, 2, 2.5, 0, @SGGUID+2, 2, 'The Mechanar - Group 001'),
@@ -386,6 +475,16 @@ INSERT INTO `waypoint_path` (`PathId`, `Point`, `PositionX`, `PositionY`, `Posit
 (@SGGUID+3,1,31.82565, -48.63669, 0.24551535, 100,100,6),
 (@SGGUID+3,2,23.20878,-18.283443,-0.00011080224,3.08923,100,2005901);
 
+DELETE FROM `string_id` WHERE `Id` BETWEEN @STRINGID+1 AND @STRINGID+7;
+INSERT INTO `string_id` (`Id`, `Name`) VALUES
+(@STRINGID+1, 'MECHANAR_BRIDGE_WAVE_01'),
+(@STRINGID+2, 'MECHANAR_BRIDGE_WAVE_02'),
+(@STRINGID+3, 'MECHANAR_BRIDGE_WAVE_03'),
+(@STRINGID+4, 'MECHANAR_BRIDGE_WAVE_04'),
+(@STRINGID+5, 'MECHANAR_BRIDGE_WAVE_05'),
+(@STRINGID+6, 'MECHANAR_BRIDGE_WAVE_06'),
+(@STRINGID+7, 'MECHANAR_PATHALEON');
+
 -- =========
 -- DBSCRIPTS
 -- =========
@@ -393,6 +492,24 @@ INSERT INTO `waypoint_path` (`PathId`, `Point`, `PositionX`, `PositionY`, `Posit
 DELETE FROM dbscripts_on_creature_movement WHERE id IN (2005901);
 INSERT INTO `dbscripts_on_creature_movement` (`id`, `delay`, `priority`, `command`, `datalong`, `datalong2`, `datalong3`, `buddy_entry`, `search_radius`, `data_flags`, `dataint`, `dataint2`, `dataint3`, `dataint4`, `x`, `y`, `z`, `o`, `comments`) VALUES
 (2005901, 0, 0, 20, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'spawn_group - change movement');
+
+-- Sniffs show the Ethereal Teleport cast, the yell and the bridge waves attacking at the same time as the spawn (0 ms).
+-- TODO: delay 1000 is a workaround: the creation of a new creature is sent to the client with the next object update
+-- (every 400 ms), but the spawn relay starts at once, so steps with delay 0 reach the client before it knows the creature
+-- (no cast visual, no chat bubble). The waves attack with the same delay, so that they cast before they are in combat.
+-- Set back to 0 once the core sends the creation before the spawn relay runs.
+DELETE FROM `dbscripts_on_relay` WHERE `id` BETWEEN @RELAYID+0 AND @RELAYID+1;
+INSERT INTO `dbscripts_on_relay` (`id`, `delay`, `priority`, `command`, `datalong`, `datalong2`, `datalong3`, `buddy_entry`, `search_radius`, `data_flags`, `dataint`, `dataint2`, `dataint3`, `dataint4`, `x`, `y`, `z`, `o`, `comments`) VALUES
+(@RELAYID+0, 1000, 0, 15, 34427, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Mechanar - Bridge Spawns - Cast Ethereal Teleport'),
+(@RELAYID+0, 1000, 1, 50, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Mechanar - Bridge Spawns - ZoneCombat Pulse'),
+-- Pathaleon spawn Script
+(@RELAYID+1, 0, 0, 21, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Mechanar - Pathaleon - Set ActiveObject'),
+(@RELAYID+1, 1000, 0, 15, 34427, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Mechanar - Pathaleon - Cast Ethereal Teleport'),
+(@RELAYID+1, 1000, 1, 0, 0, 0, 0, 0, 0, 0, 19059, 0, 0, 0, 0, 0, 0, 0, 'Mechanar - Pathaleon - Say Text'),
+(@RELAYID+1, 2000, 0, 1, 333, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Mechanar - Pathaleon - Emote State READY1H'),
+(@RELAYID+1, 30000, 0, 50, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Mechanar - Pathaleon - ZoneCombat Pulse');
+
+
 
 -- INSERT INTO `dbscripts_on_creature_death` (`id`, `delay`, `command`, `datalong`, `datalong2`, `datalong3`, `buddy_entry`, `search_radius`, `data_flags`, `dataint`, `dataint2`, `dataint3`, `dataint4`, `x`, `y`, `z`, `o`, `comments`) VALUES
 -- INSERT INTO `dbscripts_on_go_use` (`id`, `delay`, `command`, `datalong`, `datalong2`, `datalong3`, `buddy_entry`, `search_radius`, `data_flags`, `dataint`, `dataint2`, `dataint3`, `dataint4`, `x`, `y`, `z`, `o`, `comments`) VALUES
