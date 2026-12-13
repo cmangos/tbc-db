@@ -703,11 +703,10 @@ INSERT INTO `spawn_group` (`Id`, `Name`, `Type`, `MaxCount`, `WorldState`, `Flag
 -- Objects
 (@SGGUID+50, 'Slave Pens - Bound Fel Iron Chest/Solid Fel Iron Chest - Normal mode', 1, 1, 0, 0, 0),
 (@SGGUID+51, 'Slave Pens - Bound Adamantite Chest/Solid Adamantite Chest - Heroic mode', 1, 1, 0, 0, 0),
--- Groups 052-055, Flags 32 (0x20): a gathered herb or a mined vein is not replaced on another spot, its own spot spawns a node again after its respawn time.
-(@SGGUID+52, 'Slave Pens - Adamantite Deposit 181556/Rich Adamantite Deposit 181569', 1, 4, 0, 32, 0),
-(@SGGUID+53, 'Slave Pens - Slave Pens - Anchient Lichen 181278', 1, 4, 0, 32, 0),
-(@SGGUID+54, 'Slave Pens - Slave Pens - Felweed 181270', 1, 3, 0, 32, 0),
-(@SGGUID+55, 'Slave Pens - Slave Pens - Ragveil (181275) / Flame Cap (181276)', 1, 2, 0, 32, 0);
+(@SGGUID+52, 'Slave Pens - Adamantite Deposit 181556/Rich Adamantite Deposit 181569', 1, 4, 0, 0, 0),
+(@SGGUID+53, 'Slave Pens - Slave Pens - Anchient Lichen 181278', 1, 4, 0, 0, 0),
+(@SGGUID+54, 'Slave Pens - Slave Pens - Felweed 181270', 1, 3, 0, 0, 0),
+(@SGGUID+55, 'Slave Pens - Slave Pens - Ragveil (181275) / Flame Cap (181276)', 1, 2, 0, 0, 0);
 
 
 INSERT INTO `spawn_group_entry` (`Id`, `Entry`, `MinCount`, `MaxCount`, `Chance`) VALUES
