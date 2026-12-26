@@ -13678,7 +13678,6 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('267601','2676','29','0','100','0','600000','600000','0','0','0','0','37','0','0','0','0','0','0','0','0','0','0','0','Compact Harvest Reaper - Kill self after 10m'),
 -- Denni'ka
 ('341101','3411','2','0','100','0','15','0','0','0','0','0','25','0','0','0','1','1150','0','0','0','0','0','0','Denni''ka - Flee at 15% HP'),
--- Serpentbloom Snake (3680) - NSR
 -- Venture Co. Operator
 ('398801','3988','2','0','100','0','15','0','0','0','0','0','25','0','0','0','1','1150','0','0','0','0','0','0','Venture Co. Operator - Flee at 15% HP'),
 -- Venture Co. Logger 3989
@@ -27600,7 +27599,8 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('367402','3674','2','0','100','1024','15','0','0','0','0','0','25','0','0','0','1','1150','0','0','0','0','0','0','Skum - Flee at 15% HP'),
 -- Disciple of Naralex (3678) - npc_disciple_of_naralex
 -- Naralex (3679) - REQUIRES SD2 SCRIPTING FOR ESCORT PART OF THE INSTANCE
--- Serpentbloom Snake (3680) - NSR
+-- Serpentbloom Snake 3680
+('368001','3680','11','0','100','0','0','0','0','0','0','0','11','6243','0','0','50','0','0','0','0','0','0','0','Serpentbloom Snake - Cast Serpentbloom Snake Passive, Set ReactState Passive on Spawn'),
 -- Druid of the Fang 3840 - Needs more Research
 ('384001','3840','4','0','100','0','0','0','0','0','0','0','57','2','35','0','0','0','0','0','0','0','0','0','Druid of the Fang - Enable Range Mode on Aggro'),
 ('384002','3840','2','0','100','1025','50','0','20000','25000','0','0','11','8041','0','0','57','0','0','0','22','1','0','0','Druid of the Fang - Cast Serpent Form and Set Phase 1 at 50% HP'),
