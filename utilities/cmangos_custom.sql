@@ -291,6 +291,7 @@ UPDATE spell_template SET AttributesEx=AttributesEx|0x00000800 WHERE Id IN( -- S
 13589, -- Haste Aura
 20218, -- Sanctity Aura
 23060, -- Battle Squawk
+32911, -- Windfury Weapon (Npc Version)
 34123, -- Tree of Life (Passive)
 34410, -- Hellscream's Warsong
 37695, -- Stanky
