@@ -198,6 +198,14 @@ UPDATE broadcast_text SET `text`="Should Kil'jaeden rise up through the Sunwell 
 -- q.10277 'The Caverns of Time' - Addition of "The Culling of Stratholme" Dungeon
 UPDATE broadcast_text SET `Text1`="This timeway is currently collapsing. What that may hold for the past, present and future is currently unknown..." WHERE `Id` = 17669; -- This timeway collapsed and reformed. The result was Stratholme of yore. What could possibly be happening inside?
 
+-- q.4901 'Guardians of the Altar' - removing some $N variables to match classic/tbc version
+-- source: tbc classic sniff - https://www.youtube.com/watch?v=lemc6SKROJQ
+-- Before: "This blue light... It's strange, $N. What do you think it means?"
+UPDATE broadcast_text SET Text1 = "This blue light... It's strange. What do you think it means?" WHERE Id = 7375;
+-- Before: "$N, it is time for the final step; we must activate the altar."
+UPDATE broadcast_text SET Text1 = "It is time for the final step; we must activate the altar." WHERE id = 7385;
+-- Before; "Let's find the next one, $N."
+UPDATE broadcast_text SET Text1 = "Let's find the next one." WHERE id = 7410;
 -- -------------------------------
 -- Creature custom changes
 -- -------------------------------
