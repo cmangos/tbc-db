@@ -225,7 +225,7 @@ REPLACE INTO `creature_template_addon` (`entry`, `mount`, `stand_state`, `sheath
 (8440, 0, 0, 1, 0, 0, '9617'), -- Shade of Hakkar
 (8443, 0, 0, 1, 0, 0, NULL), -- Avatar of Hakkar
 (8497, 0, 0, 1, 0, 0, NULL), -- Nightmare Suppressor
-(8510, 0, 0, 1, 0, 0, NULL), -- Atal'ai Totem
+(8510, 0, 0, 1, 0, 0, '12507'), -- Atal'ai Totem
 (8580, 0, 0, 1, 0, 0, NULL), -- Atal'alarion
 (8656, 0, 0, 1, 0, 0, NULL), -- Hukku's Voidwalker
 (8657, 0, 0, 1, 0, 0, NULL), -- Hukku's Succubus
